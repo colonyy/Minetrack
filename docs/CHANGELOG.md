@@ -130,7 +130,7 @@ Faster, smaller, more features.
 - publicConfig.json is now sent over the socket connection so the frontend can be safely reloaded on rebooted instances
 - Tooltips have been optimized and updated to a more readable design
 - Initial page loading has been optimized
-- MISSING_FAVICON_BASE64 has been moved to a file, images/missing_favicon.svg to improve caching behavior (and its customizable now!)
+- MISSING_FAVICON_BASE64 has been moved to a file, images/unknown.png to improve caching behavior (and its customizable now!)
 - Peak player count labels are formatted using the graphDuration hours and now displays the timestamp seconds
 - Fixed favicon payloads being repeatedly sent.
 - Fixed the page being broken when connecting to a freshly booted instance

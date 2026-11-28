@@ -1,12 +1,138 @@
 [
 	{
-		"name": "Hypixel",
-		"ip": "mc.hypixel.net",
+		"name": "FyreMC",
+		"ip": "play.fyremc.hu",
 		"type": "PC"
 	},
 	{
-		"name": "CubeCraft",
-		"ip": "play.cubecraft.net",
+		"name": "WoodCraft",
+		"ip": "play.woodcraft.hu",
+		"type": "PC",
+		"favicon": "https://woodcraft.hu/reformed_assets/assets/imgs/logo.webp"
+	},
+	{
+		"name": "BalkerCraft",
+		"ip": "play.balkercraft.eu",
+		"type": "PC"
+	},
+	{
+		"name": "RivalsNetwork",
+		"ip": "play.rivalsnetwork.hu",
+		"type": "PC"
+	},
+	{
+		"name": "FantasyBlock",
+		"ip": "play.fantasyblock.hu",
+		"type": "PC"
+	},
+	{
+		"name": "MesterMC",
+		"ip": "play.mestermc.hu",
+		"type": "PC"
+	},
+	{
+		"name": "Neptunity",
+		"ip": "play.neptunity.net",
+		"type": "PC"
+	},
+	{
+		"name": "Topixity",
+		"ip": "play.topixity.hu",
+		"type": "PC"
+	},
+	{
+		"name": "TrinityMC",
+		"ip": "play.trinitymc.hu",
+		"type": "PC"
+	},
+	{
+		"name": "NealMinecraft",
+		"ip": "play.nealminecraft.hu",
+		"type": "PC"
+	},
+	{
+		"name": "PolarNetwork",
+		"ip": "play.polarnetwork.hu",
+		"type": "PC"
+	},
+	{
+		"name": "Heavn",
+		"ip": "play.heavn.hu",
+		"type": "PC"
+	},
+	{
+		"name": "gyorisSMP",
+		"ip": "play.gyorissmp.hu",
+		"type": "PC"
+	},
+	{
+		"name": "VanityEmpire",
+		"ip": "play.vanityempire.hu",
+		"type": "PC"
+	},
+	{
+		"name": "ApollyonCraft",
+		"ip": "play.apollyoncraft.eu",
+		"type": "PC"
+	},
+	{
+		"name": "GGPlanet",
+		"ip": "play.ggplanet.hu",
+		"type": "PC"
+	},
+	{
+		"name": "PannoniaMC",
+		"ip": "play.pannoniamc.hu",
+		"type": "PC"
+	},
+	{
+		"name": "MineMania",
+		"ip": "play.minemania.hu",
+		"type": "PC"
+	},
+	{
+		"name": "HarmoniaNetwork",
+		"ip": "play.harmonianetwork.hu",
+		"type": "PC"
+	},
+	{
+		"name": "ParentLand",
+		"ip": "play.parentlandmc.hu",
+		"type": "PC"
+	},
+	{
+		"name": "MineZone",
+		"ip": "play.minezone.hu",
+		"type": "PC"
+	},
+	{
+		"name": "MineSide",
+		"ip": "play.mineside.hu",
+		"type": "PC"
+	},
+	{
+		"name": "DiaVerse",
+		"ip": "play.diaverse.hu",
+		"type": "PC"
+	},
+	{
+		"name": "ChaosMC",
+		"ip": "play.chaosmc.hu",
+		"type": "PC"
+	},
+	{
+		"name": "Welnox",
+		"ip": "play.welnox.club",
+		"type": "PC"
+	},
+	{
+		"name": "Syxnth",
+		"ip": "play.syxnth.xyz",
+		"type": "PC"
+	},
+	{
+		"name": "LegacyMC",
+		"ip": "play.legacymc.hu",
 		"type": "PC"
 	}
 ]
