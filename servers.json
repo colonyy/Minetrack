@@ -116,11 +116,6 @@
 		"type": "PC"
 	},
 	{
-		"name": "ChaosMC",
-		"ip": "play.chaosmc.hu",
-		"type": "PC"
-	},
-	{
 		"name": "Welnox",
 		"ip": "play.welnox.club",
 		"type": "PC"
